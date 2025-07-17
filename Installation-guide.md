@@ -6,8 +6,7 @@
     ╚══════╝   ╚═╝   ╚══════╝╚═╝      ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝     ╚══╝╚══╝ ╚═╝╚═╝  ╚═╝╚═╝
                                                                                                    
 
-# Installation guide
-## From releases
+# From releases
 
  1. Go to the [Releases](https://github.com/JaatrovyKnedlicek/SysForge/releases) page.
  2. Download the `.zip` version for your system:
@@ -17,7 +16,7 @@
  3. Extract it.
  4. Run `SysForge.exe`
 
-## From Source
+# From Source
 For installing from source, you need to have .NET 9 installed.
  1. Clone the repository:
  ~~~ 
